@@ -90,6 +90,7 @@
 
   .members { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
   .members li { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 7px 16px; }
+  #owners .members li { background: var(--panel-2); border-color: var(--accent); }
 
   .cta-band { text-align: center; background: linear-gradient(180deg, rgba(255,90,20,.12), transparent); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .cta-band p { color: var(--muted); max-width: 560px; margin: 8px auto 24px; }
@@ -209,10 +210,18 @@
     </div>
   </section>
 
-  <section id="members" style="background: var(--panel); border-top: 1px solid var(--line);">
+  <section id="owners" style="background: var(--panel); border-top: 1px solid var(--line);">
     <div class="wrap">
-      <h2>Official members</h2>
-      <p class="sub">The people who make up the 2B2X community.</p>
+      <h2>Owned by DOOM</h2>
+      <p class="sub">2B2X is owned and run by the official members of DOOM.</p>
+      <ul class="members owners" id="owner-list"></ul>
+    </div>
+  </section>
+
+  <section id="members">
+    <div class="wrap">
+      <h2>Community members</h2>
+      <p class="sub">The rest of the official 2B2X community.</p>
       <ul class="members" id="member-list"></ul>
     </div>
   </section>
@@ -239,19 +248,27 @@
   // Fill in the permanent Discord invite link to show the Discord buttons.
   const DISCORD_INVITE = "";
 
-  const MEMBERS = [
-    "OldManStrong", "Majin Keishun", "itsDUDUbaby", "The duke", "Kris",
-    "englandisgood", "Tao", "WINTER", "Bottlerocket", "D--A--B--S",
-    "owlmints", "The Legendary HITMAN", "unknownguy59093", "ŞĨÐĘ",
-    "DDT WAFFLES", "HYBRID", "マキロン", "Brendan", "Walp"
+  const OWNERS = [
+    "Kris", "Majin Keishun", "itsDUDUbaby", "englandisgood", "Groot",
+    "Master luke", "Not me", "TIBSKO", "WINTER", "ŞĨÐĘ", "FerrasBrooke", "Walp"
   ];
 
-  const list = document.getElementById("member-list");
-  MEMBERS.forEach(function (name) {
-    const li = document.createElement("li");
-    li.textContent = name;
-    list.appendChild(li);
-  });
+  const MEMBERS = [
+    "OldManStrong", "The duke", "Tao", "Bottlerocket", "D--A--B--S",
+    "owlmints", "The Legendary HITMAN", "unknownguy59093",
+    "DDT WAFFLES", "HYBRID", "マキロン", "Brendan"
+  ];
+
+  function fill(id, names) {
+    const list = document.getElementById(id);
+    names.forEach(function (name) {
+      const li = document.createElement("li");
+      li.textContent = name;
+      list.appendChild(li);
+    });
+  }
+  fill("owner-list", OWNERS);
+  fill("member-list", MEMBERS);
 
   if (DISCORD_INVITE) {
     document.querySelectorAll("[data-discord]").forEach(function (a) {
