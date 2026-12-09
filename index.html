@@ -104,7 +104,16 @@
 
   .members { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
   .members li { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 7px 16px; }
-  #owners .members li { background: var(--panel-2); border-color: var(--accent); }
+  #owners {
+    border-top: 1px solid var(--line);
+    background:
+      linear-gradient(90deg, rgba(11,11,11,.88) 0%, rgba(11,11,11,.7) 55%, rgba(11,11,11,.45) 100%),
+      url("images/doom.jpg") center 35% / cover no-repeat,
+      var(--panel);
+  }
+  #owners h2, #owners .sub { text-shadow: 0 2px 14px rgba(0,0,0,.85); }
+  #owners .sub { color: #d9d2cb; }
+  #owners .members li { background: rgba(26,26,26,.85); border-color: var(--accent); }
 
   .cta-band {
     text-align: center; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
@@ -231,7 +240,7 @@
     </div>
   </section>
 
-  <section id="owners" style="background: var(--panel); border-top: 1px solid var(--line);">
+  <section id="owners">
     <div class="wrap">
       <h2>Owned by DOOM</h2>
       <p class="sub">2B2X is owned and run by the official members of DOOM.</p>
