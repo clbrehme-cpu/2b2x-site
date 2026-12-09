@@ -84,6 +84,16 @@
   .copy:hover { border-color: var(--accent); }
   .copy.done { color: #6fe08d; border-color: #6fe08d; }
 
+  #play {
+    border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    background:
+      linear-gradient(180deg, rgba(11,11,11,.78), rgba(11,11,11,.62) 50%, rgba(11,11,11,.85)),
+      url("images/lava.jpg") center / cover no-repeat,
+      var(--panel);
+  }
+  #play h2, #play .sub { text-shadow: 0 2px 14px rgba(0,0,0,.85); }
+  #play .sub { color: #d9d2cb; }
+  #play .card { background: rgba(18,18,18,.78); backdrop-filter: blur(4px); border-color: rgba(255,90,20,.35); }
   .features { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
   .features .card p { margin: 8px 0 0; color: var(--muted); }
 
@@ -183,7 +193,7 @@
     </div>
   </section>
 
-  <section id="play" style="background: var(--panel); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+  <section id="play">
     <div class="wrap">
       <h2>What you can do</h2>
       <p class="sub">Everyone plays together, whichever edition they own.</p>
