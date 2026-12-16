@@ -303,38 +303,7 @@
   const MEMBERS = [
     "OldManStrong", "The duke", "Tao", "Bottlerocket", "D--A--B--S",
     "owlmints", "The Legendary HITMAN", "unknownguy59093",
-    "DDT WAFFLES", "マキロン", "Brendan","Imbetter"
-  ];
-
-  function fill(id, names) {
-    const list = document.getElementById(id);
-    names.forEach(function (name) {
-      const li = document.createElement("li");
-      li.textContent = name;
-      list.appendChild(li);
-    });
-  }
-  fill("owner-list", OWNERS);
-  fill("member-list", MEMBERS);
-
-  if (DISCORD_INVITE) {
-    document.querySelectorAll("[data-discord]").forEach(function (a) {
-      a.href = DISCORD_INVITE;
-      a.hidden = false;
-    });
-  }
-
-  document.querySelectorAll(".copy").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      const text = btn.dataset.copy;
-      const done = function () {
-        const old = btn.textContent;
-        btn.textContent = "Copied";
-        btn.classList.add("done");
-        setTimeout(function () { btn.textContent = old; btn.classList.remove("done"); }, 1400);
-      };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done, function () {});
+    "DDT WAFFLES", "マキロン", "Brendan","Imbetter","Woozy"        navigator.clipboard.writeText(text).then(done, function () {});
       } else {
         const t = document.createElement("textarea");
         t.value = text; document.body.appendChild(t); t.select();
