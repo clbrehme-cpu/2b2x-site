@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2B2X | Crossplay Anarchy Minecraft Server</title>
-<meta name="description" content="2B2X is a Java and Bedrock crossplay anarchy survival Minecraft server with PvP arenas and parkour. Join at 2b2x.net.">
+<title>2B2X | Java &amp; Bedrock Anarchy Survival</title>
+<meta name="description" content="2B2X is a Java and Bedrock crossplay anarchy survival Minecraft server. One world. No rules. Make your mark.">
 <meta name="theme-color" content="#ff5a14">
 <link rel="canonical" href="https://2b2x.net/">
 
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="2B2X">
 <meta property="og:url" content="https://2b2x.net/">
 <meta property="og:title" content="2B2X | Forge Your Legacy in Pure Chaos">
-<meta property="og:description" content="Java &amp; Bedrock crossplay anarchy Minecraft server. One world, no rules, plus PvP arenas and parkour. Join at 2b2x.net.">
+<meta property="og:description" content="Java &amp; Bedrock crossplay anarchy survival. One world. No rules. Make your mark.">
 <meta property="og:image" content="https://2b2x.net/images/social.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="A demonic skull fortress built from blocks, surrounded by rivers of lava">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="2B2X | Forge Your Legacy in Pure Chaos">
-<meta name="twitter:description" content="Java &amp; Bedrock crossplay anarchy Minecraft server. Join at 2b2x.net.">
+<meta name="twitter:description" content="Java &amp; Bedrock crossplay anarchy survival. One world. No rules. Make your mark.">
 <meta name="twitter:image" content="https://2b2x.net/images/social.jpg">
 <style>
   :root {
@@ -145,6 +145,21 @@
   footer { padding: 36px 0 48px; text-align: center; color: var(--muted); font-size: .9rem; }
   footer b { color: var(--text); font-family: Oswald, "Arial Narrow", Impact, sans-serif; letter-spacing: .06em; }
   [hidden] { display: none !important; }
+
+  .archives {
+    background:
+      linear-gradient(180deg, rgba(11,11,11,.84), rgba(11,11,11,.92)),
+      url("images/doom.jpg") center 35% / cover no-repeat,
+      var(--panel);
+    border-block: 1px solid var(--line);
+  }
+  .archive-note { color: var(--muted); font-size: .86rem; margin-top: 18px; }
+  .bounties { background: linear-gradient(135deg, #1b0e0a, #111 58%, #1b100c); border-bottom: 1px solid var(--line); }
+  .bounty-layout { display: grid; grid-template-columns: 1.15fr .85fr; gap: 22px; align-items: center; }
+  .bounty-card { background: rgba(8,8,8,.72); border-color: rgba(255,90,20,.55); }
+  .bounty-title { font: 700 clamp(2rem,5vw,3.3rem)/1.02 Oswald, Impact, sans-serif; color: var(--accent-2); margin-bottom: 14px; }
+  .bounty-card p { color: var(--muted); margin-bottom: 20px; }
+  @media (max-width: 700px) { .bounty-layout { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -154,8 +169,10 @@
     <a class="brand" href="#top"><b>2B2X</b><span>Absolute Freedom</span></a>
     <nav>
       <a class="link" href="#join">Join</a>
-      <a class="link" href="#play">Game modes</a>
-      <a class="link" href="#members">Members</a>
+      <a class="link" href="#play">Survival</a>
+      <a class="link" href="#archives">Trophy archives</a>
+      <a class="link" href="#bounties">Bounties</a>
+      <a class="link" href="#members">Community</a>
       <a class="btn" href="#join">Join Server</a>
     </nav>
   </div>
@@ -167,10 +184,10 @@
     <div class="wrap">
       <div class="eyebrow">Java &amp; Bedrock crossplay</div>
       <h1>Forge Your Legacy in Pure Chaos</h1>
-      <p class="lead">One world. No rules. No limits. Anarchy survival where Java and Bedrock players share the same server, plus PvP arenas and parkour challenges.</p>
+      <p class="lead">One world. No rules. No limits. Anarchy survival where Java and Bedrock players share the same world. Build, raid, explore, and make your mark.</p>
       <div class="cta">
         <a class="btn" href="#join">Get the server address</a>
-        <a class="btn ghost" data-discord href="#" hidden>Join our Discord</a>
+        <a class="btn ghost" href="https://discord.gg/ptPEfdmdk" target="_blank" rel="noopener">Join our Discord</a>
       </div>
     </div>
   </section>
@@ -203,18 +220,7 @@
           </div>
         </article>
 
-        <article class="card">
-          <div class="tag">PvP &amp; Parkour</div>
-          <h3>Arenas &amp; Challenges</h3>
-          <div class="field">
-            <div><small>Server address</small><code>pvp.2b2x.net</code></div>
-            <button class="copy" data-copy="pvp.2b2x.net">Copy</button>
-          </div>
-          <div class="field">
-            <div><small>Port</small><code>50033</code></div>
-            <button class="copy" data-copy="50033">Copy</button>
-          </div>
-        </article>
+        
       </div>
     </div>
   </section>
@@ -257,18 +263,39 @@
     </div>
   </section>
 
-  <section id="owners">
+  
+  <section id="archives" class="archives">
     <div class="wrap">
-      <h2>Owned by DOOM</h2>
-      <p class="sub">2B2X is owned and run by the official members of DOOM.</p>
-      <ul class="members owners" id="owner-list"></ul>
+      <h2>The trophy archives</h2>
+      <p class="sub">Every kill has a story. Record the creatures and players that become part of 2B2X history.</p>
+      <div class="features">
+        <article class="card"><div class="tag">Mob collection</div><h3>Heads from every mob</h3><p>A community collection covering every Minecraft mob type, from common overworld creatures to rare and dangerous encounters. Track what has been collected and who earned each trophy.</p></article>
+        <article class="card"><div class="tag">Player trophies</div><h3>Player kill records</h3><p>Record notable player kills with the killer, player defeated, date, location and weapon where known. Give each entry its own story and lore.</p></article>
+        <article class="card"><div class="tag">Collection lore</div><h3>Build the archive</h3><p>Keep a record of the rarest finds, memorable kills and collection milestones. Community submissions help build the history of the server.</p></article>
+      </div>
+      <p class="archive-note">The archive is a community record managed through Discord. It does not change vanilla gameplay or claim that every mob naturally drops a head.</p>
+    </div>
+  </section>
+
+  <section id="bounties" class="bounties">
+    <div class="wrap bounty-layout">
+      <div>
+        <div class="tag">Names go on the board</div>
+        <h2>Player bounty board</h2>
+        <p class="sub">Put a name on the board and offer a player-made reward. Bounties are community-run: players decide whether to take the hunt, and the reward and claim are handled through Discord.</p>
+      </div>
+      <div class="card bounty-card">
+        <div class="bounty-title">WANTED.<br>HUNTED.<br>REMEMBERED.</div>
+        <p>Check Discord for current targets, reward details and bounty claims.</p>
+        <a class="btn" href="https://discord.gg/ptPEfdmdk" target="_blank" rel="noopener">View bounties in Discord</a>
+      </div>
     </div>
   </section>
 
   <section id="members">
     <div class="wrap">
-      <h2>Community members</h2>
-      <p class="sub">The rest of the official 2B2X community.</p>
+      <h2>Community players</h2>
+      <p class="sub">The players who make the 2B2X world what it is.</p>
       <ul class="members" id="member-list"></ul>
     </div>
   </section>
@@ -278,7 +305,7 @@
       <h2>Join the chaos</h2>
       <p>Become part of the history. Grab the address above and jump in.</p>
       <a class="btn" href="#join">Server address</a>
-      <a class="btn ghost" data-discord href="#" hidden>Discord</a>
+      <a class="btn ghost" href="https://discord.gg/ptPEfdmdk" target="_blank" rel="noopener">Discord</a>
     </div>
   </section>
 
@@ -292,26 +319,47 @@
 </footer>
 
 <script>
-  // Fill in the permanent Discord invite link to show the Discord buttons.
-  const DISCORD_INVITE = "";
-
-  const OWNERS = [
-    "Kris", "Majin Keishun", "itsDUDUbaby", "englandisgood"
-    , "TIBSKO", "Carn", "ŞĨÐĘ", "FerrasBrooke", "Walp"
+  const COMMUNITY_PLAYERS = [
+    "OldManStrong", "The duke", "Tao", "Bottlerocket", "D--A--B--S",
+    "owlmints", "The Legendary HITMAN", "unknownguy59093", "DDT WAFFLES",
+    "マキロン", "Brendan", "Imbetter", "Woozy",
+    "Kris", "englandisgood", "TIBSKO", "Carn", "ŞĨÐĘ", "FerrasBrooke", "Walp"
   ];
 
-  const MEMBERS = [
-    "OldManStrong", "The duke", "Tao", "Bottlerocket", "D--A--B--S",
-    "owlmints", "The Legendary HITMAN", "unknownguy59093",
-    "DDT WAFFLES", "マキロン", "Brendan","Imbetter","Woozy"              
-   ];
-  
-    navigator.clipboard.writeText(text).then(done, function () {});
-      } else {
-        const t = document.createElement("textarea");
-        t.value = text; document.body.appendChild(t); t.select();
-        try { document.execCommand("copy"); done(); } catch (e) {}
-        document.body.removeChild(t);
+  const memberList = document.getElementById("member-list");
+  COMMUNITY_PLAYERS.forEach(name => {
+    const item = document.createElement("li");
+    item.textContent = name;
+    memberList.appendChild(item);
+  });
+
+  document.querySelectorAll("[data-copy]").forEach(button => {
+    button.addEventListener("click", async () => {
+      const value = button.dataset.copy;
+      const original = button.textContent;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(value);
+        } else {
+          const field = document.createElement("textarea");
+          field.value = value;
+          field.style.position = "fixed";
+          field.style.opacity = "0";
+          document.body.appendChild(field);
+          field.select();
+          const copied = document.execCommand("copy");
+          field.remove();
+          if (!copied) throw new Error("Copy failed");
+        }
+        button.textContent = "Copied!";
+        button.classList.add("done");
+        window.setTimeout(() => {
+          button.textContent = original;
+          button.classList.remove("done");
+        }, 1500);
+      } catch (error) {
+        button.textContent = "Copy failed";
+        window.setTimeout(() => { button.textContent = original; }, 1500);
       }
     });
   });
